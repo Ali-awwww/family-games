@@ -93,7 +93,7 @@ fun FootballGameView(
                         BotDifficulty.HARD -> 8.0
                     } * Math.PI / 180.0
                     val angle = atan2(by - py, bx - px) + error
-                    logic.setTarget(i, px + cos(angle) * 40f, py + sin(angle) * 40f)
+                    logic.setTarget(i, (px + cos(angle) * 40f).toFloat(), (py + sin(angle) * 40f).toFloat())
                 }
                 logic.tick(dt)
                 val goals = logic.score(0) + logic.score(1)
