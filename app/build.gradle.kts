@@ -83,6 +83,21 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
 
+    // Core pin (fix round 4, see BUILD-1.0.0-COMPOSEFIX.md §5): the 1.19.0
+    // pull is removed by the BOM downgrade (composeBom 2026.11.01 ->
+    // 2026.06.01 in gradle/libs.versions.toml) — foundation-android 1.13.0
+    // required androidx.core:core 1.19.0, and core 1.19.0's own
+    // dependencyConstraint then upgraded core-ktx 1.17.0 -> 1.19.0.
+    // These constraints record the intended versions and align any LOWER
+    // transitive requirement up to 1.17.0 (minCompileSdk 36, verified live).
+    // They do NOT cap a higher requirement: if a future dependency ever
+    // requires core/core-ktx > 1.17.0 again, resolution will still pick the
+    // higher version and checkDebugAarMetadata will fail again.
+    constraints {
+        implementation("androidx.core:core-ktx:1.17.0")
+        implementation("androidx.core:core:1.17.0")
+    }
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
