@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ALL user-visible Arabic strings live here (SPEC §7.4 / §8.1).
+     No hard-coded Arabic strings in code. RTL: Arabic-first UI. -->
+<resources>
+    <string name="app_name">تحدي العائلة</string>
+
+    <!-- Games -->
+    <string name="game_football">كرة القدم</string>
+    <string name="desc_football">سجّل أهدافاً أكثر من خصمك قبل انتهاء الوقت</string>
+    <string name="game_tanks">الدبابات</string>
+    <string name="desc_tanks">آخر دبابة صامدة تفوز — أطلق النار وتفادَ</string>
+    <string name="game_racing">السباق</string>
+    <string name="desc_racing">أكمل 3 لفات أولاً وتفادَ بقع الزيت</string>
+    <string name="game_sumo">السومو</string>
+    <string name="desc_sumo">ادفع خصمك خارج الحلبة</string>
+    <string name="game_snake">الثعبان</string>
+    <string name="desc_snake">كُل واكبر، ولا تصطدم بأي شيء</string>
+    <string name="game_airhockey">هوكي الطاولة</string>
+    <string name="desc_airhockey">اسحب المضرب وسجّل في مرمى خصمك</string>
+    <string name="game_tictactoe">إكس أو</string>
+    <string name="desc_tictactoe">ثلاثة في صف واحد تفوز</string>
+    <string name="game_catchmoment">صيد اللحظة</string>
+    <string name="desc_catchmoment">أوقف المؤشر في المنطقة الذهبية بدقة</string>
+
+    <!-- How to play (one sentence goal + controls, §4.7) -->
+    <string name="how_football">اسحب لاعبك نحو الكرة؛ تُركل تلقائياً عند اللمس. سجّل أكثر قبل انتهاء الوقت.</string>
+    <string name="how_tanks">زر التدوير يدير الدبابة، وزر النار يطلق. 3 أرواح لكل لاعب.</string>
+    <string name="how_racing">اضغط باستمرار للتسريع، وارفع إصبعك قبل بقع الزيت وإلا انزلقت.</string>
+    <string name="how_sumo">ادفع للإطاحة بخصمك، وتفادَ في اللحظة المناسبة. أول من يفوز بـ 3 جولات.</string>
+    <string name="how_snake">زرّا الانعطاف يميناً ويساراً فقط. كُل الطعام ولا تصطدم.</string>
+    <string name="how_airhockey">اسحب مضربك بإصبعك في نصفك فقط. سجّل أكثر خلال 60 ثانية.</string>
+    <string name="how_tictactoe">المس خلية فارغة لوضع علامتك. ثلاثة في صف تفوز، والأفضل من 3 مباريات.</string>
+    <string name="how_catchmoment">اضغط زرّك لإيقاف المؤشر في المنطقة الذهبية. الدقة أهم من السرعة.</string>
+    <string name="how_to_play">كيف تلعب؟</string>
+    <string name="start">ابدأ</string>
+
+    <!-- Home / navigation -->
+    <string name="tournament">البطولة</string>
+    <string name="records">سجلّاتي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="best_result">أفضل نتيجة: %1$d</string>
+    <string name="mute">كتم الصوت</string>
+    <string name="unmute">تشغيل الصوت</string>
+
+    <!-- Player count picker -->
+    <string name="how_many_players">كم لاعباً؟</string>
+    <string name="play_solo">العب وحدك</string>
+    <string name="add_bots">أضف بوتات</string>
+    <string name="difficulty">الصعوبة</string>
+    <string name="easy">سهل</string>
+    <string name="medium">متوسط</string>
+    <string name="hard">صعب</string>
+    <string name="teams_mode">وضع الفرق 2 ضد 2</string>
+    <string name="team">الفريق</string>
+
+    <!-- Game screen -->
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+    <string name="quit">خروج</string>
+    <string name="end_tournament">إنهاء البطولة</string>
+    <string name="next">التالي</string>
+    <string name="round">الجولة</string>
+    <string name="goals">الأهداف</string>
+    <string name="points">النقاط</string>
+    <string name="winner">الفائز</string>
+    <string name="draw">تعادل</string>
+    <string name="golden_goal">الهدف الذهبي!</string>
+    <string name="get_ready">استعد…</string>
+    <string name="play_again">العب مجدداً</string>
+    <string name="back_home">العودة للرئيسية</string>
+    <string name="rotate">تدوير</string>
+    <string name="fire">نار</string>
+    <string name="push">ادفع</string>
+    <string name="dodge">تفادَ</string>
+    <string name="turn_left">يسار</string>
+    <string name="turn_right">يمين</string>
+    <string name="accelerate">تسريع</string>
+    <string name="stop_marker">أوقف</string>
+
+    <!-- Results / tournament -->
+    <string name="results">النتائج</string>
+    <string name="tournament_table">جدول البطولة</string>
+    <string name="tournament_setup">إعداد البطولة</string>
+    <string name="number_of_games">عدد المباريات</string>
+    <string name="choose_games">اختر الألعاب</string>
+    <string name="all_games">كل الألعاب</string>
+    <string name="tournament_winner">بطل البطولة</string>
+    <string name="duel">مبارزة</string>
+    <string name="unfinished_tournament">بطولة غير مكتملة — النقاط محفوظة</string>
+
+    <!-- Records -->
+    <string name="best_score">أفضل نتيجة</string>
+    <string name="wins">الانتصارات</string>
+    <string name="played">المباريات</string>
+    <string name="tournament_wins">بطولات فاز بها</string>
+    <string name="no_records_yet">لا سجلات بعد — العب أول مباراة!</string>
+
+    <!-- Settings -->
+    <string name="sound_effects">المؤثرات الصوتية</string>
+    <string name="left_handed">اليد اليسرى</string>
+    <string name="font_size">حجم الخط</string>
+    <string name="small">صغير</string>
+    <string name="large">كبير</string>
+    <string name="reset_records">إعادة تعيين السجلات</string>
+    <string name="reset_confirm">هل أنت متأكد من مسح كل السجلات؟ لا يمكن التراجع.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="version">الإصدار 1.0.0</string>
+    <string name="language">اللغة: العربية</string>
+</resources>
